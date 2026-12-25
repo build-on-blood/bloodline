@@ -1,0 +1,5 @@
+# Example config — every secret below is a famous FAKE test value, not a real one.
+aws_key = AKIAIOSFODNN7EXAMPLE
+github = ghp_ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789
+password = hunter2hunter2
+-----BEGIN RSA PRIVATE KEY-----

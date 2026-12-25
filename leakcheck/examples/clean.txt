@@ -1,0 +1,5 @@
+Meeting notes — Tuesday
+We agreed to ship the report on Friday.
+Lunch order: two sandwiches, one salad.
+The password field stays empty in the example config.
+Remember to water the plants.

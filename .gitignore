@@ -1,0 +1,5 @@
+# Built Blood binaries (rebuild with `blood build`)
+leakcheck/leakcheck
+docstamp/docstamp
+rowcheck/rowcheck
+*.o
